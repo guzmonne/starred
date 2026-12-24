@@ -689,6 +689,7 @@
 
 ## cli 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [paulilaaso/lue](https://github.com/paulilaaso/lue) - Terminal eBook Reader with Audiobook-Quality Text-to-Speech — Supports EPUB, PDF, DOCX, HTML, RTF, TXT, and MD.
 - [mfontanini/presenterm](https://github.com/mfontanini/presenterm) - A markdown terminal slideshow tool
 - [ccbrown/iocraft](https://github.com/ccbrown/iocraft) - A Rust crate for beautiful, artisanally crafted CLIs, TUIs, and text-based IO.
@@ -830,6 +831,7 @@
 
 ## compiler 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
 - [exaloop/codon](https://github.com/exaloop/codon) - A high-performance, zero-overhead, extensible Python compiler with built-in NumPy support
 - [google/mtail](https://github.com/google/mtail) - extract internal monitoring data from application logs for collection in a timeseries database
@@ -3109,6 +3111,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [BoundaryML/baml](https://github.com/BoundaryML/baml) - The programming language for agents
 - [argotorg/solidity](https://github.com/argotorg/solidity) - Solidity, the Smart Contract Programming Language
 - [charlax/professional-programming](https://github.com/charlax/professional-programming) - A collection of learning resources for curious software engineers
